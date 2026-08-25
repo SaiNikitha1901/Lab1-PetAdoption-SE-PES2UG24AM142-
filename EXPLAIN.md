@@ -90,25 +90,3 @@ It has four parts:
 
 This is in `use_case_flow/UseCaseFlow_ReviewAdoptionApplication.docx` (and `.pdf`).
 
-## How the files were made
-
-The diagram was drawn programmatically (actors, ovals, arrows, and the dashed
-`<<include>>`/`<<extend>>` relationships) and saved directly as a PDF. The requirements
-table and the use-case flow were generated as real `.docx`/`.xlsx` files, not just plain
-text, so they open normally in Word/Excel/Google Docs.
-
-## What's left for you to do
-
-1. Skim the three deliverables and make sure the wording sounds like *your own* work.
-2. Create a new empty repository on GitHub (e.g., `Lab1-PetAdoption-SE`).
-3. Push this folder to it — see the commands below.
-
-```bash
-cd "Lab1_PetAdoption_SE"
-git init                                   # already done for you
-git add -A
-git commit -m "Lab 1: Requirements, use-case diagram, and use-case flow"
-git branch -M main
-git remote add origin <your-empty-repo-URL>
-git push -u origin main
-```
