@@ -19,7 +19,6 @@ prospective adopter questionnaires, and managing foster home placement timelines
 | 2 | UML Use-Case Diagram — all actors, 7 use cases, ≥1 `<<include>>` and ≥1 `<<extend>>` | [`use_case_diagram/UseCaseDiagram.pdf`](use_case_diagram/UseCaseDiagram.pdf) |
 | 3 | Use-Case Flow Specification (1 page) for UC-04 "Review Adoption Application" — Preconditions, Postconditions, Main Success Scenario, Alternate Flow | [`use_case_flow/UseCaseFlow_ReviewAdoptionApplication.docx`](use_case_flow/UseCaseFlow_ReviewAdoptionApplication.docx), [`use_case_flow/UseCaseFlow_ReviewAdoptionApplication.pdf`](use_case_flow/UseCaseFlow_ReviewAdoptionApplication.pdf) |
 
-See [`EXPLAIN.md`](EXPLAIN.md) for a plain-language walkthrough of what was built and why.
 
 ## Use Cases Modelled
 
